@@ -386,3 +386,10 @@ Reference videos ARE downloaded for measurement since 2026-11-22 (user decision,
 - What (user note): "animations could fit the city's structure and map a bit better" on a demo whose city was drawn as an abstract plate. How now: `taste.json` `map-follows-real-city` and motion rule 35.
 - What (user notes, 2026-12-20): the rising 3D city opening and the hook devices were approved, 3D is an extra and not for every map, and effect timing was wrong because effects were placed by file start. How now: `taste.json` `city-film-opens-on-its-city` and `sfx-peak-on-picture-hit`, motion rules 36-37.
 - What (user question): a film was started with project-specific scripts and the Vidbucks step was left out of the brief without telling the user. How now: when another renderer or script builds the picture, Vidbucks still measures the reference and gates the render (`quality_gate.py`, then `analyze_reference.py --compare`), and the delivery report names the Vidbucks tools that were used and those that were not.
+- Lessons from the long city film (2026-12-23, observed on one production):
+  - Drawn cards that hold still (vote count, tax card, chapter title) get one shared slow push-in; this cleared 16 frozen-picture warnings in `quality_gate.py`.
+  - Old USGS topographic sheets are georeferenced: they can be laid in the right place on a 2D map or a 3D scene for "the city back then".
+  - A pipe, road or rail line on a map is drawn from a sourced address or route, never from an assumed path.
+  - While the camera is moving, motion measurement cannot find an object's landing frame: check effect sync on a frame strip of the finished video.
+  - Do not run Whisper or `quality_gate.py` during a long render: memory ran out and the render stopped half-way.
+  - Known false alarms: `script_lint.py` reads "Follow <street name>" as a call to action and counts a chaptered script's whole chapter as one scene; `words_check.py` flags a literal "where it meets the railroad" as a cliche. Check the sentence, then name the false alarm in the report.
