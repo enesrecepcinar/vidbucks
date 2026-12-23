@@ -1,5 +1,58 @@
-{"rules": [
- {"id": "joins-vary", "text": "Transitions, entrances and sounds vary across the film; the same join or whoosh on every beat is a note the user already gave (2026-11-17).", "check": "look", "severity": "WARN", "since": "2026-11-17", "from": "user note: use different transition styles"},
- {"id": "news-shows-sources", "text": "News films show the researched sources on screen (article captures with the spoken line highlighted, posts, footage) and change their edit per section; no picture repeats without a reason.", "check": "look", "profiles": ["board", "motion", "vlog"], "since": "2026-11-18", "from": "user note on the NSA film v1"},
- {"id": "real-footage-over-cards", "text": "Prefer real footage and real pictures to static designed cards when the story has them.", "check": "look", "since": "2026-11-18", "from": "user note on the NSA film v1"}
-]}
+{
+ "rules": [
+  {
+   "id": "joins-vary",
+   "text": "Transitions, entrances and sounds vary across the film; the same join or whoosh on every beat is a note the user already gave (2026-11-17).",
+   "check": "look",
+   "severity": "WARN",
+   "since": "2026-11-17",
+   "from": "user note: use different transition styles"
+  },
+  {
+   "id": "news-shows-sources",
+   "text": "News films show the researched sources on screen (article captures with the spoken line highlighted, posts, footage) and change their edit per section; no picture repeats without a reason.",
+   "check": "look",
+   "profiles": [
+    "board",
+    "motion",
+    "vlog"
+   ],
+   "since": "2026-11-18",
+   "from": "user note on the NSA film v1"
+  },
+  {
+   "id": "real-footage-over-cards",
+   "text": "Prefer real footage and real pictures to static designed cards when the story has them.",
+   "check": "look",
+   "since": "2026-11-18",
+   "from": "user note on the NSA film v1"
+  },
+  {
+   "id": "map-follows-real-city",
+   "text": "Map and city films: every animation follows the real place - true boundaries, main streets, river and rail in their real position, scale and orientation - never a generic city or an abstract plate; compare each animated map scene with a real map or aerial before the final render.",
+   "check": "look",
+   "values": {},
+   "severity": "WARN",
+   "since": "2026-12-23",
+   "from": "user note on a city documentary demo, 2026-12-23"
+  },
+  {
+   "id": "city-film-opens-on-its-city",
+   "text": "City documentaries open on that city's own 3D buildings rising with sound effects, and the strongest pictures go in the first 30-60 s; each film gets its own look. 3D is an extra: not every map becomes 3D.",
+   "check": "look",
+   "values": {},
+   "severity": "WARN",
+   "since": "2026-12-23",
+   "from": "user notes on city documentary demos, 2026-12-20"
+  },
+  {
+   "id": "sfx-peak-on-picture-hit",
+   "text": "A sound effect's audible peak (not its file start) lands on the picture's hit, within 0.07 s, measured on the render; under speech, effects stay in the background.",
+   "check": "look",
+   "values": {},
+   "severity": "WARN",
+   "since": "2026-12-23",
+   "from": "user note on city documentary demos, 2026-12-20: effect timing was wrong"
+  }
+ ]
+}

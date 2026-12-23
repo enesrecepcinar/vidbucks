@@ -61,4 +61,16 @@ These are defaults with reasons, not bans: when the user's direction differs, fo
     over a moving mesh, a bright rim, an inner top highlight; SVG displacement + specular light for liquid glass.
     Note: a smooth, morph-driven edit reads ~0.6 "still" to `quality_gate --profile motion` (slow glides at 64x36);
     judge it on the review sheets, not on rule 32's cut-rate targets, which are for fast sizzle cuts.
-
+35. **Map animation follows the real place** (user note, 2026-12-23: animations should fit the city's structure and map
+    better): build from boundary and street data (Census TIGER, OpenStreetMap, Natural Earth), keep the main avenues, river
+    and rail in true position, scale and orientation on every surface, and let the camera travel along real geography so the
+    3D scene, the city map and the boundary read as one place. Symbolic parts (colours, trees, missing heights) and
+    today's buildings in a past year are labelled on screen. Compare each scene with a real map or aerial before rendering.
+36. **City films open on the city itself** (user notes, 2026-12-20): its real buildings rise one by one with sound, the best
+    pictures sit in the first 30-60 s, and the look changes from film to film. 3D stays an extra; most maps remain 2D.
+    Hook devices the user approved, use the ones that fit: say the oddity in the first sentence; build the "expected" version
+    first (labelled as an assumption), then turn it into the real one; stop the main map just before the answer (~20 s) and
+    finish it at the end; drop the effects for ~1 s before the biggest hit while the music keeps playing.
+37. **Effects are placed by their peak, not by their file start** (user note, 2026-12-20: effect timing was wrong): whooshes
+    can peak 0.2-0.4 s in and a riser several seconds in, and an object's landing depends on the length of its move. Measure
+    the peak, subtract it from the picture's hit, add the scene's start time, then check the render: at most 0.07 s apart.
